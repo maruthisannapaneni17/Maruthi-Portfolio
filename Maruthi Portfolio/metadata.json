@@ -1,0 +1,6 @@
+{
+  "name": "Maruthi Sannapaneni Portfolio",
+  "description": "Premium interactive portfolio website for Maruthi Sannapaneni, Data Analyst & AI Engineer, featuring interactive dashboards, sentiment analysis, and machine learning projects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
